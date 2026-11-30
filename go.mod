@@ -3,7 +3,7 @@ module github.com/jaxxstorm/proxyt
 go 1.27.3
 
 require (
-	github.com/charmbracelet/fang v1.0.0
+	github.com/charmbracelet/fang v1.0.1
 	github.com/jaxxstorm/log v0.0.0-20260318153214-631c633e2071
 	github.com/jaxxstorm/vers v0.0.3
 	github.com/prometheus/client_golang v1.25.0
